@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Angaben für die Stores — Heilige Schrift</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="../img/icono-32.png" type="image/png" />
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <style>
+      .campo { margin: 18px 0; }
+      .campo label { font-weight: 600; }
+      .cuenta { float: right; color: var(--muted); font-size: .9rem; }
+      .fila-copiar { display: flex; gap: 8px; margin-top: 6px; align-items: flex-start; }
+      .fila-copiar input, .fila-copiar textarea { flex: 1; min-width: 0; font: inherit; font-size: .97rem; color: var(--text);
+        background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+      .fila-copiar textarea { resize: vertical; line-height: 1.5; }
+      .copiar { min-height: 44px; padding: 0 16px; border-radius: 12px; border: 0; background: var(--accent);
+        color: var(--on-accent); font: inherit; font-weight: 600; cursor: pointer; flex: 0 0 auto; }
+      .descargas { columns: 2 260px; padding-left: 1.2em; }
+      .nota { color: var(--muted); font-size: .95rem; }
+      .tabla th[scope=row] { width: 42%; font-weight: 600; background: var(--surface-alt); }
+      code, .tabla td { overflow-wrap: anywhere; }
+      .aviso { border-left: 4px solid var(--accent); background: var(--surface); padding: 12px 16px; border-radius: 0 12px 12px 0; }
+      #copiado { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--text); color: var(--bg);
+        padding: 10px 18px; border-radius: 999px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+      #copiado.visible { opacity: 1; }
+    </style>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Zum Inhalt springen</a>
+    <header class="cabecera">
+      <div class="contenedor">
+        <a class="marca" href="../"><img src="../img/icono-192.png" alt="" width="36" height="36" />Heilige Schrift</a>
+        <nav class="menu" aria-label="Hauptmenü">
+          <a href="../">Start</a><a href="../hilfe.html">Hilfe</a><a href="../privacy.html">Datenschutz</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" class="pagina">
+      <div class="contenedor texto">
+        <h1>Angaben für die Stores</h1>
+        <p>Alles, was Google Play Console und App Store Connect verlangen, fertig zum Kopieren. Jeder Text hält die Zeichengrenze des Stores ein. Hauptsprache: Deutsch (Deutschland).</p>
+        <nav aria-label="Auf dieser Seite"><ul>
+          <li><a href="#links">Links und Angaben</a></li>
+          <li><a href="#google">Google Play</a></li>
+          <li><a href="#apple">App Store</a></li>
+          <li><a href="#abos">Unterstützer-Abos</a></li>
+          <li><a href="#vorher">Vor dem Einreichen</a></li>
+        </ul></nav>
+
+        <h2 id="links">Links und Angaben</h2>
+        <div class="campo">
+          <label for="url-privacy">Datenschutzerklärung</label>
+          <div class="fila-copiar"><input id="url-privacy" type="text" readonly value="https://aruxo02.github.io/bibliawebDE/privacy.html"><button type="button" class="copiar" data-para="url-privacy">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="url-help">Support / Hilfe</label>
+          <div class="fila-copiar"><input id="url-help" type="text" readonly value="https://aruxo02.github.io/bibliawebDE/hilfe.html"><button type="button" class="copiar" data-para="url-help">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="url-web">Website (Marketing)</label>
+          <div class="fila-copiar"><input id="url-web" type="text" readonly value="https://aruxo02.github.io/bibliawebDE/"><button type="button" class="copiar" data-para="url-web">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="email">Kontakt-E-Mail</label>
+          <div class="fila-copiar"><input id="email" type="text" readonly value="moilopote@gmail.com"><button type="button" class="copiar" data-para="email">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="name">Name der App (in beiden Stores)</label><span class="cuenta">15 / 30</span>
+          <div class="fila-copiar"><input id="name" type="text" readonly value="Heilige Schrift"><button type="button" class="copiar" data-para="name">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="dev">Entwickler</label>
+          <div class="fila-copiar"><input id="dev" type="text" readonly value="López Otero"><button type="button" class="copiar" data-para="dev">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="pkg">Paketname (Android) und Kennung (iOS)</label>
+          <div class="fila-copiar"><input id="pkg" type="text" readonly value="com.lopezotero.jerusalemerbibel"><button type="button" class="copiar" data-para="pkg">Kopieren</button></div>
+        </div>
+
+        <h2 id="google">Google Play</h2>
+        <h3>Haupteintrag im Store</h3>
+        <div class="campo">
+          <label for="gp-short">Kurzbeschreibung</label><span class="cuenta">70 / 80</span>
+          <div class="fila-copiar"><input id="gp-short" type="text" readonly value="Bibel mit Parallelstellen, Stundengebet und die Lesungen für jeden Tag"><button type="button" class="copiar" data-para="gp-short">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-full">Vollständige Beschreibung</label><span class="cuenta">3404 / 4000</span>
+          <div class="fila-copiar"><textarea id="gp-full" readonly rows="14">Heilige Schrift vereint in einer App die Bibel, das Gebet der Kirche und die Lesungen für jeden Tag. Gedacht für den Neokatechumenalen Weg und für alle, die das Wort Gottes lesen, beten und studieren möchten. Auf Deutsch, mit den liturgischen Kalendern für Deutschland, Österreich, die Schweiz und Liechtenstein.
+
+DIE BIBEL
+• 73 Bücher in gemeinfreien Übersetzungen: AT von Paul Riessler (1924), deuterokanonische Bücher und NT von Joseph Franz von Allioli (Ausgabe 1914).
+• Anmerkungen und Parallelstellen bei den Versen.
+• Fließtext oder ein Vers pro Zeile, in der Schrift und Größe, die dir angenehm ist.
+• Verse farbig markieren, Notizen schreiben und eigene Parallelstellen verbinden.
+• Volltextsuche, unabhängig von Akzenten.
+• Einleitungen zu den Büchern, Karten, Zeittafel, Dynastien, Kalender und Maße.
+• Dieselbe Szene in zwei Evangelien nebeneinander lesen.
+• Personen der Bibel, Kirchenväter (Catena aurea), Bibellexikon (Biblisches Wörterbuch und Calwer Bibellexikon von 1912) und das Verzeichnis des Katechismus mit Link zur Website des Vatikans.
+
+LITURGIE
+• Stundengebet: Lesehore, Laudes, Kleine Horen, Vesper und Komplet mit Psalmen, Cantica und Lesungen aus der Bibel der App und einem Link zum amtlichen Text auf katholisch.de.
+• Die Lesungen der Messe für jeden Tag und das Lektionar, im Wortlaut der Bibel der App.
+• Lesehore, Laudes und Evangelium in einem Gebet, mit Zeit der Stille.
+• Liturgischer Kalender, Kirchenjahr, Heiligenkalender mit über 5.000 Heiligen und Seligen und Schutzpatrone.
+• Wann wird es in der Messe gelesen? Gib eine Bibelstelle ein.
+
+NEOKATECHUMENALER WEG
+• Thema für die Wortgottesfeier vorbereiten, mit Aufteilung der Lesungen und Erinnerung am Vortag.
+• Das Wort erforschen mit Aufzeichnungen; Besondere Vorbereitung mit Sprachnotizen.
+• Das Liederbuch „Christus erstand“ mit Akkorden, Tonartwechsel und automatischem Scrollen; Eucharistie vorbereiten.
+• Verantwortliche: Liste der Gemeinschaft und Gruppen.
+• Geistliches Tagebuch.
+
+GEBET
+• Rosenkranz mit Anleitung.
+• Gebete, Kreuzweg, Novenen, Engel des Herrn / Regina caeli und Gewissenserforschung.
+• Gebet für die Verstorbenen, mit Erinnerung am Jahrestag.
+• Namenstage der Menschen, die dir lieb sind.
+• Lectio divina und Kommentar zum Tagesevangelium.
+• Erfahrungen: wie Gott im Leben anderer gewirkt hat, anonym erzählt und vor der Veröffentlichung geprüft.
+
+AUSSERDEM
+• Bibel und Liturgie vorlesen lassen.
+• Widget mit dem Vers des Tages (Android).
+• Lesepläne, zufälliges Evangelium und das Quiz „Wer ist wer?“.
+• Nachrichten von Vatican News und aus dem Neokatechumenalen Weg.
+• Acht Stile, dunkler Modus und minimalistischer Modus.
+• Vorschläge: schick dem Entwickler eine Idee oder melde einen Fehler.
+
+FÜR ALLE
+• Für TalkBack und VoiceOver ausgelegt: die Bibel Vers für Vers, mit Aktionen zum Markieren, für Anmerkungen und Parallelstellen oder zum Anhören.
+• Hoher Kontrast, große Schrift und Animationen abschaltbar.
+
+DEINS
+• Kostenlos, ohne Werbung, ohne Registrierung und ohne Tracking. Deine Markierungen und Notizen bleiben auf dem Handy. Auf einen Server geht ohne deinen Namen nur, was du in „Erfahrungen“ und „Vorschläge“ sendest.
+• Ein freiwilliges Monatsabo zur Unterstützung der Pflege: Es entfernt nur den Hinweis, die App zu teilen.
+• Bibel, Liturgie und Gebete funktionieren offline; Nachrichten, Erfahrungen, Vorschläge, Links und der Text des Katechismus brauchen Internet.</textarea><button type="button" class="copiar" data-para="gp-full">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-news">Versionshinweise</label><span class="cuenta">401 / 500</span>
+          <div class="fila-copiar"><textarea id="gp-news" readonly rows="8">Erste Version von Heilige Schrift:
+• Die Bibel (Riessler und Allioli) mit Anmerkungen und Parallelstellen.
+• Stundengebet, Tageslesungen und Lektionar mit Links zu katholisch.de.
+• Kalender für Deutschland, Österreich, die Schweiz und Liechtenstein.
+• Rosenkranz, Gebete, Heiligenkalender und das Liederbuch „Christus erstand“.
+• Erfahrungen und Vorschläge.
+• Für TalkBack und VoiceOver, ohne Werbung.</textarea><button type="button" class="copiar" data-para="gp-news">Kopieren</button></div>
+        </div>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: Kategorie und Bilder"><table class="tabla"><tbody><tr><th scope="row">Typ / Kategorie</th><td>App · Bücher & Nachschlagewerke</td></tr><tr><th scope="row">Symbol</th><td><a href="google-play/icono-512.png" download>PNG</a> (512 × 512)</td></tr><tr><th scope="row">Vorstellungsgrafik</th><td><a href="google-play/grafico-destacado-1024x500.png" download>PNG</a> (1024 × 500)</td></tr></tbody></table></div>
+        <h3>Screenshots für das Telefon (1080 × 1920)</h3>
+        <p class="nota">In dieser Reihenfolge: Der erste wird am häufigsten gesehen. Google Play nimmt 2 bis 8: den letzten weglassen. Region Deutschland, Sonntag, 17. Januar 2027 (2. Sonntag im Jahreskreis).</p>
+<ul class="descargas"><li><a href="google-play/capturas/01-inicio.png" download>Startbildschirm: der liturgische Tag und der Vers des Tages</a> (PNG 01)</li><li><a href="google-play/capturas/02-biblia.png" download>Der Bibelleser (Johannes 1)</a> (PNG 02)</li><li><a href="google-play/capturas/03-versiculo.png" download>Ein Vers mit Farben, Aktionen und Anmerkungen</a> (PNG 03)</li><li><a href="google-play/capturas/04-laudes.png" download>Laudes</a> (PNG 04)</li><li><a href="google-play/capturas/05-lecturas.png" download>Lesungen des Tages</a> (PNG 05)</li><li><a href="google-play/capturas/06-rosario.png" download>Rosenkranz</a> (PNG 06)</li><li><a href="google-play/capturas/07-comparar.png" download>Evangelien vergleichen</a> (PNG 07)</li><li><a href="google-play/capturas/08-mapa.png" download>Karten</a> (PNG 08)</li><li><a href="google-play/capturas/09-utilidades.png" download>Alle Funktionen</a> (PNG 09)</li></ul>
+
+        <h3>App-Inhalte</h3>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: App-Inhalte"><table class="tabla"><tbody><tr><th scope="row">Datenschutzerklärung</th><td>Die Adresse oben.</td></tr><tr><th scope="row">Werbung</th><td>Nein, die App enthält keine Werbung.</td></tr><tr><th scope="row">App-Zugriff</th><td>Alle Funktionen sind ohne Einschränkung verfügbar (keine Anmeldung).</td></tr><tr><th scope="row">Einstufung des Inhalts</th><td>Kategorie „Nachschlagewerke, Nachrichten oder Bildung“. „Nein“ bei Gewalt, Sexualität, Sprache, Drogen, Glücksspiel und Standortfreigabe. „Können Nutzer miteinander interagieren oder Inhalte austauschen?“: <strong>Ja</strong> (Erfahrungen, die andere sehen; kein Chat). „Können digitale Güter gekauft werden?“: <strong>Ja</strong> (die Unterstützer-Abos sind In-App-Käufe über die Google-Play-Abrechnung).</td></tr><tr><th scope="row">Zielgruppe</th><td>13 Jahre und älter (13–15, 16–17 und ab 18). Werden Kinder unter 13 einbezogen, gelten die Familienrichtlinien mit weiteren Anforderungen.</td></tr><tr><th scope="row">Ist es eine Nachrichten-App?</th><td>Nein: Sie hat einen Nachrichtenbereich, aber das ist nicht ihre Hauptfunktion.</td></tr><tr><th scope="row">Behörden-, Finanz- oder Gesundheits-App</th><td>Nein / keine.</td></tr><tr><th scope="row">Besondere Berechtigungen</th><td>Kein Standort, keine SMS, keine Anruflisten, kein Zugriff auf alle Dateien. Genaue Wecker: <code>SCHEDULE_EXACT_ALARM</code>, vom Nutzer erteilt (nicht <code>USE_EXACT_ALARM</code>). Das Mikrofon ist eine normale Berechtigung, abgefragt beim Aufnehmen in der „Besonderen Vorbereitung“. Der Vordergrunddienst der Glocke wird <a href="#vordergrunddienst">unten</a> erklärt.</td></tr></tbody></table></div>
+        <h3>Datensicherheit</h3>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: Datensicherheit"><table class="tabla"><tbody><tr><th scope="row">Erhebt oder teilt die App Nutzerdaten?</th><td><strong>Ja</strong>, sie erhebt Daten und teilt keine (Cloudflare verarbeitet sie nur im Auftrag).</td></tr><tr><th scope="row">Werden alle Daten bei der Übertragung verschlüsselt?</th><td>Ja (HTTPS).</td></tr><tr><th scope="row">Kontoerstellung</th><td>Die App ermöglicht kein Konto (die Gerätekennung ist keins).</td></tr><tr><th scope="row">Kann man die Löschung verlangen?</th><td>Ja: „Meine Erfahrungen“ › „Löschen“, „Meine Vorschläge“ › „Löschen“ und per E-Mail. Als URL die Datenschutzerklärung.</td></tr><tr><th scope="row">App-Aktivitäten › Sonstige von Nutzern erstellte Inhalte</th><td>Text jeder Erfahrung, Text und Kategorie jedes Vorschlags, Begründung einer Meldung. Erhoben, nicht geteilt; nicht kurzlebig verarbeitet; optional. Zweck: App-Funktionen.</td></tr><tr><th scope="row">App-Aktivitäten › App-Interaktionen</th><td>„Hat mir geholfen“ und Meldungen. Erhoben, nicht geteilt; nicht kurzlebig; optional. Zweck: App-Funktionen.</td></tr><tr><th scope="row">Geräte- oder andere IDs</th><td>Die zufällige Gerätekennung. Erhoben, nicht geteilt; nicht kurzlebig; optional. Zweck: App-Funktionen; Betrugsprävention, Sicherheit und Compliance.</td></tr><tr><th scope="row">App-Informationen und -Leistung › Diagnose</th><td>App-Version, System mit Version und Handymodell bei Vorschlägen. Erhoben, nicht geteilt; nicht kurzlebig; optional (Häkchen abwählbar). Zweck: Analysen.</td></tr></tbody></table></div>
+        <p class="nota">Alle anderen Datentypen nicht ankreuzen.</p>
+        <h3 id="vordergrunddienst">Vordergrunddienst: die Glocke der Stille</h3>
+        <p>Unter App-Inhalte › Berechtigungen für Vordergrunddienste. Typ: <strong>Sonderfall</strong> (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>). Die Texte werden auf Englisch eingetragen.</p>
+        <div class="campo">
+          <label for="gp-fgs-desc">Beschreibung der Nutzung</label>
+          <div class="fila-copiar"><textarea lang="en" id="gp-fgs-desc" readonly rows="6">Prayer silence timer. During the Liturgy of the Hours (Office of Readings + Lauds + Gospel) and Lectio Divina the user chooses a silence of 5, 10, 15 or 30 minutes; a bell rings at the end. When the user hasn&#x27;t granted &quot;Alarms &amp; reminders&quot;, a foreground service runs only during that silence, with an ongoing notification that shows the time left and a Stop button, and stops itself when the bell rings. With the permission, an alarm clock is used instead and no service runs.</textarea><button type="button" class="copiar" data-para="gp-fgs-desc">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-fgs-impact">Was passiert bei Verzögerung oder Abbruch</label>
+          <div class="fila-copiar"><textarea lang="en" id="gp-fgs-impact" readonly rows="3">The bell would ring late or not at all with the screen off (Doze defers inexact alarms by many minutes), so the user, praying with the screen off, wouldn&#x27;t know the silence has ended.</textarea><button type="button" class="copiar" data-para="gp-fgs-impact">Kopieren</button></div>
+        </div>
+        <p class="nota"><strong>Das Video fehlt:</strong> Google Play verlangt ein Video (bei YouTube nicht gelistet) dieser App: auf einem Android 14 ohne „Wecker und Erinnerungen“ eine Stille in „Lesehore + Laudes + Evangelium“ starten, die dauerhafte Benachrichtigung mit Restzeit und Stopp-Schaltfläche zeigen und die Glocke am Ende. Es muss mit der deutschen App aufgenommen werden.</p>
+
+        <h2 id="apple">App Store</h2>
+        <h3>Informationen zur App</h3>
+        <div class="campo">
+          <label for="as-subtitle">Untertitel</label><span class="cuenta">30 / 30</span>
+          <div class="fila-copiar"><input id="as-subtitle" type="text" readonly value="Stundengebet und Tageslesungen"><button type="button" class="copiar" data-para="as-subtitle">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-promo">Werbetext</label><span class="cuenta">146 / 170</span>
+          <div class="fila-copiar"><textarea id="as-promo" readonly rows="3">Lies die Bibel mit Parallelstellen, bete die Stundenpsalmen und bereite die Wortgottesfeier vor. Auf Deutsch, ohne Werbung und ohne Registrierung.</textarea><button type="button" class="copiar" data-para="as-promo">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-desc">Beschreibung</label><span class="cuenta">3529 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-desc" readonly rows="14">Heilige Schrift vereint in einer App die Bibel, das Gebet der Kirche und die Lesungen für jeden Tag. Gedacht für den Neokatechumenalen Weg und für alle, die das Wort Gottes lesen, beten und studieren möchten. Auf Deutsch, mit den liturgischen Kalendern für Deutschland, Österreich, die Schweiz und Liechtenstein.
+
+DIE BIBEL
+• 73 Bücher in gemeinfreien Übersetzungen: AT von Paul Riessler (1924), deuterokanonische Bücher und NT von Joseph Franz von Allioli (Ausgabe 1914).
+• Anmerkungen und Parallelstellen bei den Versen.
+• Fließtext oder ein Vers pro Zeile, in der Schrift und Größe, die dir angenehm ist.
+• Verse farbig markieren, Notizen schreiben und eigene Parallelstellen verbinden.
+• Volltextsuche, unabhängig von Akzenten.
+• Einleitungen zu den Büchern, Karten, Zeittafel, Dynastien, Kalender und Maße.
+• Dieselbe Szene in zwei Evangelien nebeneinander lesen.
+• Personen der Bibel, Kirchenväter (Catena aurea), Bibellexikon (Biblisches Wörterbuch und Calwer Bibellexikon von 1912) und das Verzeichnis des Katechismus mit Link zur Website des Vatikans.
+
+LITURGIE
+• Stundengebet: Lesehore, Laudes, Kleine Horen, Vesper und Komplet mit Psalmen, Cantica und Lesungen aus der Bibel der App und einem Link zum amtlichen Text auf katholisch.de.
+• Die Lesungen der Messe für jeden Tag und das Lektionar, im Wortlaut der Bibel der App.
+• Lesehore, Laudes und Evangelium in einem Gebet, mit Zeit der Stille.
+• Liturgischer Kalender, Kirchenjahr, Heiligenkalender mit über 5.000 Heiligen und Seligen und Schutzpatrone.
+• Wann wird es in der Messe gelesen? Gib eine Bibelstelle ein.
+
+NEOKATECHUMENALER WEG
+• Thema für die Wortgottesfeier vorbereiten, mit Aufteilung der Lesungen und Erinnerung am Vortag.
+• Das Wort erforschen mit Aufzeichnungen; Besondere Vorbereitung mit Sprachnotizen.
+• Das Liederbuch „Christus erstand“ mit Akkorden, Tonartwechsel und automatischem Scrollen; Eucharistie vorbereiten.
+• Verantwortliche: Liste der Gemeinschaft und Gruppen.
+• Geistliches Tagebuch.
+
+GEBET
+• Rosenkranz mit Anleitung.
+• Gebete, Kreuzweg, Novenen, Engel des Herrn / Regina caeli und Gewissenserforschung.
+• Gebet für die Verstorbenen, mit Erinnerung am Jahrestag.
+• Namenstage der Menschen, die dir lieb sind.
+• Lectio divina und Kommentar zum Tagesevangelium.
+• Erfahrungen: wie Gott im Leben anderer gewirkt hat, anonym erzählt und vor der Veröffentlichung geprüft.
+
+AUSSERDEM
+• Bibel und Liturgie vorlesen lassen.
+• Lesepläne, zufälliges Evangelium und das Quiz „Wer ist wer?“.
+• Nachrichten von Vatican News und aus dem Neokatechumenalen Weg.
+• Acht Stile, dunkler Modus und minimalistischer Modus.
+• Vorschläge: schick dem Entwickler eine Idee oder melde einen Fehler.
+
+FÜR ALLE
+• Für TalkBack und VoiceOver ausgelegt: die Bibel Vers für Vers, mit Aktionen zum Markieren, für Anmerkungen und Parallelstellen oder zum Anhören.
+• Hoher Kontrast, große Schrift und Animationen abschaltbar.
+
+DEINS
+• Kostenlos, ohne Werbung, ohne Registrierung und ohne Tracking. Deine Markierungen und Notizen bleiben auf dem Handy. Auf einen Server geht ohne deinen Namen nur, was du in „Erfahrungen“ und „Vorschläge“ sendest.
+• Ein freiwilliges Monatsabo zur Unterstützung der Pflege: Es entfernt nur den Hinweis, die App zu teilen.
+• Bibel, Liturgie und Gebete funktionieren offline; Nachrichten, Erfahrungen, Vorschläge, Links und der Text des Katechismus brauchen Internet.
+
+Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Datenschutzerklärung: https://aruxo02.github.io/bibliawebDE/privacy.html</textarea><button type="button" class="copiar" data-para="as-desc">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-keys">Schlüsselwörter (durch Kommas getrennt, ohne Leerzeichen)</label><span class="cuenta">97 / 100</span>
+          <div class="fila-copiar"><input id="as-keys" type="text" readonly value="bibel,katholisch,brevier,laudes,vesper,evangelium,lektionar,rosenkranz,gebet,psalmen,messe,novene"><button type="button" class="copiar" data-para="as-keys">Kopieren</button></div>
+        </div>
+        <p class="nota">Ohne die Wörter, die schon im Namen und Untertitel stehen.</p>
+        <div class="campo">
+          <label for="as-news">Neue Funktionen in dieser Version</label><span class="cuenta">401 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-news" readonly rows="8">Erste Version von Heilige Schrift:
+• Die Bibel (Riessler und Allioli) mit Anmerkungen und Parallelstellen.
+• Stundengebet, Tageslesungen und Lektionar mit Links zu katholisch.de.
+• Kalender für Deutschland, Österreich, die Schweiz und Liechtenstein.
+• Rosenkranz, Gebete, Heiligenkalender und das Liederbuch „Christus erstand“.
+• Erfahrungen und Vorschläge.
+• Für TalkBack und VoiceOver, ohne Werbung.</textarea><button type="button" class="copiar" data-para="as-news">Kopieren</button></div>
+        </div>
+        <p class="nota">App Store Connect fragt das erst ab dem ersten Update.</p>
+        <div class="campo">
+          <label for="as-copyright">Copyright</label>
+          <div class="fila-copiar"><input id="as-copyright" type="text" readonly value="2026 López Otero"><button type="button" class="copiar" data-para="as-copyright">Kopieren</button></div>
+        </div>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="App Store: Kategorien und Fragebögen"><table class="tabla"><tbody><tr><th scope="row">Primäre Kategorie</th><td>Nachschlagewerke (Reference)</td></tr><tr><th scope="row">Sekundäre Kategorie</th><td>Bücher (Books)</td></tr><tr><th scope="row">Altersfreigabe</th><td>Bei den Inhaltsfragen „Keine“ / „Nein“. Nutzergenerierte Inhalte: <strong>Ja</strong> (Erfahrungen, mit Prüfung vorab, Melden und Sperre). Nachrichten und Chat: Nein. Werbung: Nein. Uneingeschränkter Webzugriff: Nein (der Browser der App öffnet nur bestimmte Links). Die Abos erscheinen von selbst als In-App-Käufe.</td></tr><tr><th scope="row">Inhaltsrechte</th><td>Ja, enthält Inhalte Dritter. Halte die Nachweise bereit (gemeinfreie Bibeltexte und Lexikon, Liederbuch), falls die Prüfung danach fragt.</td></tr><tr><th scope="row">Verschlüsselung (Export)</th><td>Nur HTTPS des Systems: ausgenommen. Die App gibt das bereits an (<code>ITSAppUsesNonExemptEncryption = NO</code>).</td></tr><tr><th scope="row">Zugang für die Prüfung</th><td>Kein Demokonto nötig: Es gibt keine Anmeldung.</td></tr></tbody></table></div>
+        <h3>App-Datenschutz (Datenschutzetiketten)</h3>
+        <p class="nota">„Erfasst du oder erfassen deine Drittpartner Daten mit dieser App?“: <strong>Ja</strong>. Ergebnis im Eintrag: „Nicht mit dir verknüpfte Daten: Benutzerinhalte, Kennungen, Nutzungsdaten, Diagnose“.</p>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="App Store: App-Datenschutz"><table class="tabla"><tbody><tr><th scope="row">Benutzerinhalte › Sonstige Benutzerinhalte</th><td>Text der Erfahrungen und Begründung einer Meldung.</td></tr><tr><th scope="row">Benutzerinhalte › Kundensupport</th><td>Text und Kategorie der Vorschläge.</td></tr><tr><th scope="row">Kennungen › Geräte-ID</th><td>Die zufällige Gerätekennung.</td></tr><tr><th scope="row">Nutzungsdaten › Produktinteraktion</th><td>„Hat mir geholfen“ und Meldungen.</td></tr><tr><th scope="row">Diagnose › Sonstige Diagnosedaten</th><td>App-Version, System mit Version und Handymodell, wenn das Häkchen gesetzt ist.</td></tr><tr><th scope="row">Für alle fünf</th><td>Zweck: nur App-Funktionalität. Nicht mit der Identität verknüpft. Kein Tracking.</td></tr></tbody></table></div>
+        <div class="campo">
+          <label for="as-review">Hinweise für die Prüfung (auf Englisch)</label><span class="cuenta">1112 / 4000</span>
+          <div class="fila-copiar"><textarea lang="en" id="as-review" readonly rows="7">Catholic Bible in German (public domain translations: Riessler 1924 for the Old Testament, Allioli 1914 for the deuterocanonical books and the New Testament), psalms and readings for the Liturgy of the Hours, and Mass readings; they ship inside the app and work offline. The official liturgical texts are not included: the app links to katholisch.de. No sign-in or demo account is needed. There is no user-generated content and no data collection. The Catechism opens on vatican.va. Contact: moilopote@gmail.com The app has two online features: &quot;Erfahrungen&quot; (Funktionen &gt; Weitere), where users share a faith experience anonymously and others can mark that it helped, and &quot;Vorschläge&quot; (also in Settings), a private message to the developer. No accounts. Every experience is reviewed before publication; server-side filter for links, e-mails, phone numbers and addresses; report button with reason; automatic hiding after three reports; the developer can remove content and block the author device. Users can delete their own entries in &quot;Meine Erfahrungen&quot; and &quot;Meine Vorschläge&quot;. Contact: see the privacy policy.</textarea><button type="button" class="copiar" data-para="as-review">Kopieren</button></div>
+        </div>
+        <h3>Screenshots für iPhone 6,9″ (1290 × 2796)</h3>
+        <p class="nota">Apple verkleinert sie für kleinere iPhones. Bis zu 10; hier sind es 9.</p>
+<ul class="descargas"><li><a href="app-store/iphone-6.9/01-inicio.png" download>Startbildschirm: der liturgische Tag und der Vers des Tages</a> (PNG 01)</li><li><a href="app-store/iphone-6.9/02-biblia.png" download>Der Bibelleser (Johannes 1)</a> (PNG 02)</li><li><a href="app-store/iphone-6.9/03-versiculo.png" download>Ein Vers mit Farben, Aktionen und Anmerkungen</a> (PNG 03)</li><li><a href="app-store/iphone-6.9/04-laudes.png" download>Laudes</a> (PNG 04)</li><li><a href="app-store/iphone-6.9/05-lecturas.png" download>Lesungen des Tages</a> (PNG 05)</li><li><a href="app-store/iphone-6.9/06-rosario.png" download>Rosenkranz</a> (PNG 06)</li><li><a href="app-store/iphone-6.9/07-comparar.png" download>Evangelien vergleichen</a> (PNG 07)</li><li><a href="app-store/iphone-6.9/08-mapa.png" download>Karten</a> (PNG 08)</li><li><a href="app-store/iphone-6.9/09-utilidades.png" download>Alle Funktionen</a> (PNG 09)</li></ul>
+        <h3>Screenshots für iPad 13″ (2064 × 2752)</h3>
+        <p class="nota">Pflicht, weil die App auf dem iPad läuft.</p>
+<ul class="descargas"><li><a href="app-store/ipad-13/01-inicio.png" download>Startbildschirm: der liturgische Tag und der Vers des Tages</a> (PNG 01)</li><li><a href="app-store/ipad-13/02-biblia.png" download>Der Bibelleser (Johannes 1)</a> (PNG 02)</li><li><a href="app-store/ipad-13/03-versiculo.png" download>Ein Vers mit Farben, Aktionen und Anmerkungen</a> (PNG 03)</li><li><a href="app-store/ipad-13/04-laudes.png" download>Laudes</a> (PNG 04)</li><li><a href="app-store/ipad-13/05-lecturas.png" download>Lesungen des Tages</a> (PNG 05)</li><li><a href="app-store/ipad-13/06-rosario.png" download>Rosenkranz</a> (PNG 06)</li><li><a href="app-store/ipad-13/07-comparar.png" download>Evangelien vergleichen</a> (PNG 07)</li><li><a href="app-store/ipad-13/08-mapa.png" download>Karten</a> (PNG 08)</li><li><a href="app-store/ipad-13/09-utilidades.png" download>Alle Funktionen</a> (PNG 09)</li></ul>
+
+        <h2 id="abos">Unterstützer-Abos</h2>
+        <p>Die App bietet drei Monatsabos unter <em>Einstellungen › Unterstütze die Pflege der App</em>. In jedem Store müssen sie mit <strong>genau diesen Kennungen</strong> angelegt werden.</p>
+        <h3>1. Unterstützung Basis</h3>
+        <div class="campo">
+          <label for="sku-1">Produktkennung (in beiden Stores gleich)</label>
+          <div class="fila-copiar"><input id="sku-1" type="text" readonly value="unterstuetzung_monatlich_1"><button type="button" class="copiar" data-para="sku-1">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="name-1">Anzeigename</label><span class="cuenta">19 / 30</span>
+          <div class="fila-copiar"><input id="name-1" type="text" readonly value="Unterstützung Basis"><button type="button" class="copiar" data-para="name-1">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-1">Beschreibung</label><span class="cuenta">28 / 45</span>
+          <div class="fila-copiar"><input id="desc-1" type="text" readonly value="Eine kleine Hilfe, die zählt"><button type="button" class="copiar" data-para="desc-1">Kopieren</button></div>
+        </div>
+        <p class="nota">Preis: 1,00 € im Monat bei Google Play · die Preisstufe, die 1 € am nächsten liegt, im App Store.</p>
+        <h3>2. Monatliche Unterstützung</h3>
+        <div class="campo">
+          <label for="sku-2">Produktkennung (in beiden Stores gleich)</label>
+          <div class="fila-copiar"><input id="sku-2" type="text" readonly value="unterstuetzung_monatlich_2"><button type="button" class="copiar" data-para="sku-2">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="name-2">Anzeigename</label><span class="cuenta">24 / 30</span>
+          <div class="fila-copiar"><input id="name-2" type="text" readonly value="Monatliche Unterstützung"><button type="button" class="copiar" data-para="name-2">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-2">Beschreibung</label><span class="cuenta">27 / 45</span>
+          <div class="fila-copiar"><input id="desc-2" type="text" readonly value="Damit sie immer besser wird"><button type="button" class="copiar" data-para="desc-2">Kopieren</button></div>
+        </div>
+        <p class="nota">Preis: 2,00 € im Monat bei Google Play · die Preisstufe, die 2 € am nächsten liegt, im App Store.</p>
+        <h3>3. Großzügige Unterstützung</h3>
+        <div class="campo">
+          <label for="sku-3">Produktkennung (in beiden Stores gleich)</label>
+          <div class="fila-copiar"><input id="sku-3" type="text" readonly value="unterstuetzung_monatlich_3"><button type="button" class="copiar" data-para="sku-3">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="name-3">Anzeigename</label><span class="cuenta">24 / 30</span>
+          <div class="fila-copiar"><input id="name-3" type="text" readonly value="Großzügige Unterstützung"><button type="button" class="copiar" data-para="name-3">Kopieren</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-3">Beschreibung</label><span class="cuenta">32 / 45</span>
+          <div class="fila-copiar"><input id="desc-3" type="text" readonly value="Damit sie mehr Menschen erreicht"><button type="button" class="copiar" data-para="desc-3">Kopieren</button></div>
+        </div>
+        <p class="nota">Preis: 3,00 € im Monat bei Google Play · die Preisstufe, die 3 € am nächsten liegt, im App Store.</p>
+        <h3>Google Play Console</h3>
+        <ol>
+          <li>Lege das <strong>Zahlungsprofil</strong> an, falls noch nicht vorhanden.</li>
+          <li>Lade zuerst eine Version der App in einen Testkanal hoch (die erste .aab von Hand): Vorher lässt Google keine Produkte anlegen.</li>
+          <li>Monetarisieren › Produkte › <strong>Abos</strong> › Abo erstellen, eines je Kennung.</li>
+          <li>Füge jedem einen <strong>Basisplan</strong> hinzu: automatische Verlängerung, monatlich, Preis, und aktiviere ihn. Keine Angebote oder Testzeiträume.</li>
+          <li>Zum Testen ohne Bezahlung: Einstellungen › Lizenztests › deine Google-Adresse eintragen.</li>
+        </ol>
+        <h3>App Store Connect</h3>
+        <ol>
+          <li>Unterzeichne den Vertrag für <strong>kostenpflichtige Apps</strong> mit Bank- und Steuerdaten.</li>
+          <li>Deine App › Monetarisierung › <strong>Abos</strong> › Gruppe <strong>Unterstützung</strong> anlegen.</li>
+          <li>In der Gruppe die drei Abos mit den Kennungen oben anlegen: Dauer <strong>1 Monat</strong>, Preis und deutsche Lokalisierung.</li>
+          <li>Die Stufe mit 3 € ganz oben einordnen, damit der Wechsel richtig funktioniert.</li>
+          <li>Jedes Abo verlangt für die Prüfung einen Screenshot des Kaufbildschirms: auf einem iPhone aufnehmen.</li>
+          <li>Beim ersten Mal werden die Abos zusammen mit der App-Version geprüft.</li>
+        </ol>
+        <div class="aviso"><p><strong>Achtung bei Apple:</strong> Richtlinie 3.1.2 verlangt, dass ein Abo etwas bietet. Diese entfernen den Hinweis auf dem Startbildschirm, die App zu teilen: Erkläre das in der Notiz und füge je einen Screenshot mit dem Hinweis und vom Unterstützungsbildschirm bei. Lehnt Apple trotzdem ab, wäre die Alternative eine Trinkgeld-Funktion mit drei Einzelkäufen; dafür müsste die App geändert werden.</p></div>
+        <div class="campo">
+          <label for="sub-note">Notiz für die Prüfung von Apple (Abos, auf Englisch)</label>
+          <div class="fila-copiar"><textarea lang="en" id="sub-note" readonly rows="5">The subscriptions in the &quot;Unterstützung&quot; group support the app&#x27;s upkeep (updates, fixes and new texts). Subscribing removes the Home banner that invites the user to share the app on WhatsApp, Facebook or Instagram, which appears on some days of each week and cannot be dismissed. All other content is free for everyone. They are under Einstellungen &gt; Unterstütze die Pflege der App (Settings &gt; Support the app). No account is needed.</textarea><button type="button" class="copiar" data-para="sub-note">Kopieren</button></div>
+        </div>
+
+        <h2 id="vorher">Vor dem Einreichen</h2>
+        <div class="aviso">
+          <ul>
+            <li><strong>Der Name.</strong> Die App heißt „Heilige Schrift“. Verwende im Eintrag, in den Schlüsselwörtern und in den Bildern keine Titel geschützter Bibelausgaben. Die Kennung <code>com.lopezotero.jerusalemerbibel</code> ist nur in der Adresse des Google-Play-Eintrags zu sehen, lässt sich aber nach der ersten Veröffentlichung nicht mehr ändern: Soll sie anders lauten, vorher ändern.</li>
+            <li><strong>Name im App Store.</strong> Apple erlaubt keine zwei Apps mit demselben Namen. Ist „Heilige Schrift“ vergeben, zum Beispiel „Heilige Schrift und Gebet“ (25 Zeichen); auf dem Handy bleibt „Heilige Schrift“.</li>
+            <li><strong>Anbieterkennzeichnung.</strong> Für Angebote in Deutschland, Österreich und der Schweiz prüfen, ob die Website und die Store-Einträge ein Impressum brauchen; auch die Angaben als Händler nach dem EU-Gesetz über digitale Dienste verlangen beide Stores.</li>
+            <li><strong>Google Play verlangt eine signierte .aab</strong> mit eigenem Upload-Schlüssel (nicht die Test-APK). Gut aufbewahren.</li>
+            <li>Neue persönliche Google-Play-Konten brauchen zuerst einen <strong>geschlossenen Test mit 12 Personen über 14 Tage</strong>.</li>
+            <li>Für iOS braucht es das Apple Developer Program und einen Build mit EAS Build oder auf einem Mac.</li>
+            <li>Die App braucht ihr eigenes EAS-Projekt und eigene Store-Einträge.</li>
+            <li>Nach der Veröffentlichung in <code>index.html</code> die beiden Schaltflächen „Bald verfügbar“ durch die Links der Stores ersetzen.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <div id="copiado" role="status" aria-live="polite"></div>
+    <footer class="pie"><div class="contenedor"><p>Heilige Schrift · Eine App von López Otero</p></div></footer>
+    <script>
+      const aviso = document.getElementById('copiado');
+      let t;
+      document.querySelectorAll('.copiar').forEach((b) => {
+        const campo = document.getElementById(b.dataset.para);
+        const etiqueta = document.querySelector('label[for="' + b.dataset.para + '"]').textContent;
+        b.setAttribute('aria-label', 'Kopieren: ' + etiqueta);
+        b.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(campo.value);
+          } catch (e) {
+            campo.select();
+            document.execCommand('copy');
+          }
+          aviso.textContent = 'Kopiert: ' + etiqueta;
+          aviso.classList.add('visible');
+          clearTimeout(t);
+          t = setTimeout(() => aviso.classList.remove('visible'), 1800);
+        });
+      });
+    </script>
+  </body>
+</html>
