@@ -54,4 +54,4 @@ El texto es la Biblia de Riessler (AT, 1924) y Allioli (deuterocanónicos y NT, 
 - Cuando la app esté publicada, cambiar en `index.html` los dos botones «Bald verfügbar» por los enlaces (hay un comentario encima).
 - **Impressum:** confirmar si la web y las fichas necesitan aviso legal (en Alemania, Austria y Suiza suele exigirse a quien cobra); no se ha puesto ninguno porque pide datos postales del dueño.
 
-Identificador de la app: `com.lopezotero.jerusalemerbibel`. Contacto: el que sale en el pie de la web.
+Identificador de la app: `com.lopezotero.heiligeschrift`. Contacto: el que sale en el pie de la web.
