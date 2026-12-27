@@ -49,7 +49,6 @@ El texto es la Biblia de Riessler (AT, 1924) y Allioli (deuterocanónicos y NT, 
 
 ## Pendiente
 
-- Vídeo del servicio en primer plano (campana del silencio) para Google Play, grabado con la app en alemán.
 - Suscripciones `unterstuetzung_monatlich_1`, `unterstuetzung_monatlich_2` y `unterstuetzung_monatlich_3` en las dos tiendas.
 - Cuando la app esté publicada, cambiar en `index.html` los dos botones «Bald verfügbar» por los enlaces (hay un comentario encima).
 - **Impressum:** confirmar si la web y las fichas necesitan aviso legal (en Alemania, Austria y Suiza suele exigirse a quien cobra); no se ha puesto ninguno porque pide datos postales del dueño.
